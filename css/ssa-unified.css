@@ -419,3 +419,28 @@ footer,.site-footer{background:var(--ssa-emerald-950);color:#e8f5ed}
 @media(max-width:1100px){.why-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.achievement-section{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:820px){.signature-hero{padding-top:72px;padding-bottom:90px}.why-grid,.instructors-grid,.testimonial-grid{width:calc(100% - 32px)}.instructors-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.about-image img{min-height:240px}}
 @media(max-width:600px){.why-grid,.instructors-grid,.testimonial-grid{grid-template-columns:1fr}.why-us,.instructors-section,.testimonials{padding-top:56px;padding-bottom:56px}.achievement-card{padding:22px 10px}.achievement-card h2{font-size:18px}.portal-showcase-card{min-height:0}.signature-hero{padding-top:58px}.hero-certification{font-size:8px}}
+
+
+/* Authentication refinement — balanced form spacing and long-form signup flow */
+.auth-shell--login{grid-template-columns:.96fr 1.04fr}
+.auth-shell--signup{grid-template-columns:.9fr 1.1fr;min-height:760px}
+.auth-shell--signup .auth-form-side{align-items:start;padding:38px 42px}
+.auth-shell--signup .login-container{width:min(470px,100%);margin:auto}
+.auth-shell--signup .login-card>p{margin-bottom:20px}
+.auth-shell--signup form .input-group{margin:11px 0}
+.auth-shell--signup .terms{margin:16px 0}
+.auth-shell--signup .terms label{display:flex;align-items:flex-start;gap:9px;font-weight:500;line-height:1.55}
+.auth-shell--signup .terms input{width:auto;min-height:0;margin-top:4px}
+.auth-shell--signup .password-strength{height:5px;margin:5px 0 3px;overflow:hidden;border-radius:8px;background:#e8f0eb}
+.auth-shell--signup #strengthBar{height:100%;width:0;border-radius:8px;background:var(--ssa-emerald-600);transition:width .2s ease}
+.auth-shell--signup #strengthText{display:block;margin-bottom:8px;color:var(--ssa-muted);font-size:11px}
+.auth-shell--signup .section-title{margin:16px 0 8px;color:var(--ssa-emerald-800);font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
+.auth-shell--signup .login-card .divider{margin:16px 0}
+.auth-shell--signup .google-btn{width:100%}
+.auth-links{margin-top:22px;text-align:center}
+.auth-links p{margin:8px 0;font-size:12px}
+.privileged-login-link{padding-top:12px;border-top:1px solid var(--ssa-line)}
+.privileged-login-link a{color:var(--ssa-emerald-800);font-weight:750}
+.input-group input:focus,.input-group select:focus,.input-group textarea:focus{position:relative;z-index:1}
+@media(max-width:820px){.auth-shell--signup{grid-template-columns:1fr}.auth-shell--signup .auth-form-side{padding:28px 24px}.auth-shell--signup .auth-showcase{min-height:310px}}
+@media(max-width:600px){.auth-shell--signup .auth-form-side{padding:24px 18px}.auth-shell--signup .login-card h1{font-size:26px}.auth-shell--signup .login-card>p{font-size:12px}}
