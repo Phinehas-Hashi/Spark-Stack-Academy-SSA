@@ -363,3 +363,14 @@ footer,.site-footer{background:var(--ssa-emerald-950);color:#e8f5ed}
  .page-header h1,.founder-command-header h1,.welcome-panel h1{font-size:26px}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+
+/* Public-site loading state and common structural utilities */
+#preloader{position:fixed;z-index:9999;inset:0;display:grid;place-items:center;background:#fff;transition:opacity .25s ease,visibility .25s ease}
+#preloader .loader{display:flex;flex-direction:column;align-items:center;gap:14px;color:var(--ssa-emerald-900)}
+#preloader img{width:84px;height:84px;object-fit:contain}
+#preloader h2{font-size:18px;color:var(--ssa-emerald-900);margin:0}
+.loading-bar{width:180px;height:5px;overflow:hidden;border-radius:10px;background:#e5f2e9}
+.loading-bar span{display:block;width:45%;height:100%;border-radius:10px;background:var(--ssa-emerald-600);animation:ssa-loading 1.2s ease-in-out infinite}
+@keyframes ssa-loading{0%{transform:translateX(-110%)}100%{transform:translateX(330%)}}
+.container,.page-container{width:min(1200px,calc(100% - 40px));margin-inline:auto}
